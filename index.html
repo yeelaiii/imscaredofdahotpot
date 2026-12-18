@@ -1,4 +1,5 @@
 <title>Chongqing to Yunnan</title>
+<meta name="claude:search" content="A scrapbook-style trip companion for a twelve-day trip through Chongqing and Yunnan, China. Day pages with tickable stops, a hand-drawn route map with city stamps, a food and photo-spot wishlist, bookings, to-dos, packing and a shared expense split.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1297,6 +1298,7 @@ const P={
  heilongtan:{c:"lj",en:"Black Dragon Pool",cn:"黑龙潭公园"},
  ljg:{c:"lj",en:"Lijiang Sanyi Airport",cn:"丽江三义国际机场"},
  szx:{c:"sz",en:"Shenzhen Bao'an Airport T3",cn:"深圳宝安国际机场T3航站楼"},
+ szhotel:{c:"sz",en:"TRUE GO X Hotel (Coastal City, Nanshan)",cn:"秋果酒店X(深圳海岸城南山地铁站店)",addr:"广东深圳南山区南山大道1140号"},
  ltago:{c:"sz",en:"Long Time Ago lamb skewers (Huaide Wanxianghui, Fuyong)",cn:"很久以前羊肉串(怀德万象汇店)",addr:"深圳市宝安区福永 怀德万象汇"}
 };
 const DAYS=[
@@ -1313,11 +1315,11 @@ const DAYS=[
   {t:"",title:"Chongqing 1949 show (~75 min)",note:"Book a slot: listings show 16:00, 17:00 and 19:30. Rings A and B rotate.",place:"t1949"},
   {t:"",title:"Dinner",note:"Afternoon show → Nanshan night-view dinner. 19:30 show → eat near Ciqikou first.",place:"nanshan"}]},
  {date:"2026-12-30",c:"cq",title:"Wulong day trip",sleep:"lindu",sun:"18:04",stops:[
-  {t:"07:00",title:"Line 6 from Xiaoshizi to Chongqing East",note:"The branch may need a change at Liujiaping. Check Amap the night before.",place:"cqeast"},
-  {t:"08:00",title:"High-speed train to Wulong South",note:"~35–40 min (unverified). Tickets open ~15 Dec.",place:"wulongs"},
+  {t:"07:00",title:"Line 6 from Xiaoshizi to Chongqing East",note:"The branch may need a change at Liujiaping. Check Amap the night before. Train leaves 08:08.",place:"cqeast"},
+  {t:"08:08",title:"Train to Wulong South (arrives 08:46)",note:"Booked: car 1, seats 14D + 14F. Gate 29B (may change). No paper ticket: show your passports at the staffed gate. Ref in Trip → Bookings.",place:"wulongs"},
   {t:"09:00",title:"Shuttle to the Three Natural Bridges (~3h)",note:"Lots of steps down and back up. Combined ticket ~¥260 (unverified).",place:"sanqiao"},
   {t:"13:00",title:"Longshuixia Gorge (~1.5h)",place:"longshuixia"},
-  {t:"17:00",title:"Train back to Chongqing",note:"Easy dinner near the hotel and an early night before NYE."}]},
+  {t:"17:34",title:"Train back: Wulong South → Chongqing East (arrives 18:19)",note:"Booked: car 6, seats 08D + 08F. Passports at the staffed gate. Easy dinner near the hotel and an early night before NYE.",place:"wulongs"}]},
  {date:"2026-12-31",c:"cq",title:"Pandas, Liziba, New Year's Eve",sleep:"lindu",sun:"18:04",stops:[
   {t:"09:00",title:"Chongqing Zoo pandas",note:"Metro Line 2 to Dongwuyuan. Pandas are usually most active in the morning.",place:"zoo"},
   {t:"11:30",title:"Liziba monorail through the building",note:"Watch from the viewing area below the station.",place:"liziba"},
@@ -1366,12 +1368,13 @@ const DAYS=[
   {t:"13:20",title:"Optional: Impression Lijiang",note:"A 2025 listing shows 13:20 and 14:50 shows. Unverified for Jan 2027.",place:"impression"},
   {t:"16:00",title:"Back to Lijiang, splurge hotel, rest"},
   {t:"19:00",title:"Old Town or Shuhe Old Town",place:"shuhe"}]},
- {date:"2027-01-07",c:"sz",title:"Fly to Shenzhen",sleep:null,sun:"17:55",stops:[
+ {date:"2027-01-07",c:"sz",title:"Fly to Shenzhen",sleep:"szhotel",sun:"17:55",stops:[
   {t:"08:00",title:"Leave for Lijiang airport",note:"Arrive 3h before, as Trip.com recommends.",place:"ljg"},
   {t:"11:45",title:"Fly Lijiang → Shenzhen T3",note:"CZ8582 · separate bookings: sit together. Refs in Trip → Bookings."},
-  {t:"14:10",title:"Land at Bao'an T3, to the airport hotel",note:"Bags may stay checked through: ask China Southern. Overnight bag in carry-on.",place:"szx"},
-  {t:"18:00",title:"Dinner: Long Time Ago lamb skewers 很久以前",note:"Staff grill the skewers for you. Queue on the WeChat account 很久以前羊肉串 before you go (walk-ins often wait ~40 min). About ¥125 each (unverified). Ask 不要辣 for Elijah's skewers.",place:"ltago"}]},
+  {t:"14:10",title:"Land at Bao'an T3, Didi to the hotel in Nanshan",note:"Bags may stay checked through: ask China Southern. Overnight bag in carry-on. Shenzhen hotels don't put out toothbrushes, combs or razors: pack your own or ask the front desk.",place:"szhotel"},
+  {t:"18:00",title:"Dinner: Long Time Ago lamb skewers 很久以前",note:"Staff grill the skewers for you. Queue on the WeChat account 很久以前羊肉串 before you go (walk-ins often wait ~40 min). About ¥125 each (unverified). Ask 不要辣 for Elijah's skewers. This branch is near the airport, a long way from the Nanshan hotel: look for a closer one in Amap.",place:"ltago"}]},
  {date:"2027-01-08",c:"home",title:"Home",sleep:null,sun:"",stops:[
+  {t:"04:45",title:"Didi from the hotel to T3",note:"About 18 km in a straight line. Check the drive time in Amap the night before.",place:"szx"},
   {t:"05:30",title:"At Bao'an T3 for check-in",place:"szx"},
   {t:"08:00",title:"Fly Shenzhen → Singapore",note:"CZ8117"},
   {t:"12:10",title:"Land at Changi T1"}]}
@@ -1428,8 +1431,8 @@ const PEOPLE=["Elijah","Ashley"];
 // Departure board rows. Times and flight numbers are the ones already in the day plan above.
 const DEPARTS=[
  {date:"2026-12-28",t:"14:35",code:"CZ2096",to:"CHONGQING",air:true},
- {date:"2026-12-30",t:"08:00",code:"TRAIN",to:"WULONG"},
- {date:"2026-12-30",t:"17:00",code:"TRAIN",to:"CHONGQING"},
+ {date:"2026-12-30",t:"08:08",code:"T2427",to:"WULONG",booked:true},
+ {date:"2026-12-30",t:"17:34",code:"T2374",to:"CHONGQING",booked:true},
  {date:"2027-01-01",t:"14:00",code:"CA4485",to:"DALI",air:true},
  {date:"2027-01-03",t:"10:00",code:"TRAIN",to:"SHANGRI-LA"},
  {date:"2027-01-05",t:"08:30",code:"CAR",to:"LIJIANG"},
@@ -1649,7 +1652,7 @@ function placeBtns(id,{compact}={}){const p=P[id];if(!p)return"";return `<div cl
 const FLAP_CS="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
 const flaps=(s,w)=>`<span class="tiles">${String(s).padEnd(w," ").slice(0,w).split("").map(ch=>`<span class="flap" data-ch="${esc(ch)}"><i>${ch===" "?"&nbsp;":esc(ch)}</i></span>`).join("")}</span>`;
 function boardHTML(rows,{dates,title}={}){if(!rows.length)return"";
- const ground=rows.some(r=>!r.air);
+ const ground=rows.some(r=>!r.air&&!r.booked);
  return `<div class="board" role="table" aria-label="${esc(title||"Departures")}"><div class="bh"><b>${esc(title||"DEPARTURES")}</b><span>出发</span></div>
  ${rows.map(r=>`<div class="brow" role="row" aria-label="${esc((dates?fmtDate(r.date,{day:"numeric",month:"short"})+", ":"")+r.t+", "+r.code+" to "+r.to)}">${dates?`<span class="bd" aria-hidden="true">${esc(fmtDate(r.date,{day:"numeric",month:"short"}))}</span>`:""}<span aria-hidden="true" style="display:flex;gap:4px">${flaps(r.t,5)}${flaps(r.code,6)}${flaps(r.to,10)}</span></div>`).join("")}
  ${ground?`<div class="bf">Train and car times are from the plan, not tickets.</div>`:""}</div>`}
